@@ -2,13 +2,15 @@
 
 Here, we will have a true programming language, designed to hack your brain again (hopefully).
 
-# HACKSCRIPT - RE-HACK YOUR BRAIN
+# Hackscript - re-hack your brain
 
 Hackscript is a programming language **(not a serious one)** which I claimed it **"the easy Malbolge"**. It doesn't care about readability, or clean code, or anything else, but challenges the coder for writing something that can actually be useful. 
 
 Hackscript is designed to fulfill only with short code, symbols, meaningless sequences of characters, and in its core encouraging short-hand implementation rather than a proper one. 
 
-It also has a list of golden principles called **Hackscript in general** which goes like this:
+# Hackscript in general
+
+Hackscript also has a list of golden principles called **Hackscript in general** which goes like this:
 
 ```
 HACKSCRIPT IN GENERAL (v2.0.0):
@@ -39,7 +41,7 @@ Rules of Hackscript: (or Theory of Hackscript)
 
 Happy coding!
 ```
-# WHY SHOULD YOU USE HACKSCRIPT?
+# Why should you use Hackscript?
 
 - You want to think to make your brain harder. 
 - You don't want to waste too much time to code, but to think.
@@ -48,13 +50,13 @@ Happy coding!
 - You like raw coding.
 - Need some crazy unknown esoteric programming language to make a proper project without worrying about libraries.
 
-# WHY SHOULD YOU NOT USE HACKSCRIPT?
+# Why should you not use Hackscript?
 
 - Don't like crazy syntax and crazy symbols.
 - Addicted to "modern" stuff.
 - Simply no care (please support uwu ❤️ ❤️ `:))) ok i was not serious` )
 
-# DECIDED TO TRY?
+# Decided to try?
 
 Then jump on tutorial now 👍 
 
