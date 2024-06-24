@@ -24,7 +24,7 @@ Hackscript speech of itself:
 
 Rules of Hackscript: (or Theory of Hackscript)
 
-#1: Malbolge-style mixs with high-level-style become Hackscript.
+#1: Malbolge-style mixes with high-level-style become Hackscript.
 #2: No complete support, instead, deal with everything in Hackscript, with Hackscript no way escape.
 #3: Completion can be done with replacement.
 #4: Readability can be done with confusion.
